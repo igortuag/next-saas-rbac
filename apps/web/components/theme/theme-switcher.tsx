@@ -19,7 +19,8 @@ export function ThemeSwitcher() {
       <DropdownMenuTrigger
         render={
           <Button variant="ghost" size="icon">
-            {resolvedTheme === 'dark' ? <Moon size={16} /> : <Sun size={16} />}
+            <Moon className="invisible w-0 h-0 dark:visible dark:w-4 dark:h-4" />
+            <Sun className="visible w-4 h-4 dark:invisible dark:w-0 dark:h-0" />
             <div className="sr-only">Toggle theme</div>
           </Button>
         }
