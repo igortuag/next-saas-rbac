@@ -1,8 +1,9 @@
 import { CookiesFn, getCookie } from 'cookies-next';
 import ky from 'ky';
+import { env } from '@saas/env';
 
 export const api = ky.create({
-  prefix: process.env.NEXT_PUBLIC_API_URL,
+  prefix: env.NEXT_PUBLIC_API_URL,
   hooks: {
     beforeRequest: [
       async ({ request }) => {
