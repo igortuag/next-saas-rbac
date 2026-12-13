@@ -10,10 +10,10 @@ export const env = createEnv({
     GITHUB_OAUTH_CLIENT_SECRET: z.string(),
     GITHUB_OAUTH_CLIENT_REDIRECT_URI: z.string(),
   },
-  client: {
-    NEXT_PUBLIC_API_URL: z.string().url(),
+  client: {},
+  shared: {
+    NEXT_PUBLIC_API_URL: z.url(),
   },
-  shared: {},
   runtimeEnv: {
     SERVER_PORT: process.env.SERVER_PORT,
     DATABASE_URL: process.env.DATABASE_URL,
